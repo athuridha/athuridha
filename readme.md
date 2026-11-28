@@ -1,54 +1,65 @@
-<h2 align="left">
-  <abc>
-    <br>Hi there! <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30"><br>
-    <br> I'm @athuridha, a Web Developer & Graphic Designer :computer:<br>
-    <br>
-      <img src="https://miro.medium.com/max/1360/0*7Q3yvSIv_t0ioJ-Z.gif" alt="Coder GIF" width="500">
-  </abc>
-</h2> 
+# Amara Thuridha
+
+**IT Support & Data Analyst** · Karawang, West Java, Indonesia
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-athuridha-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/athuridha)
+[![Portfolio](https://img.shields.io/badge/Portfolio-athuridha.my.id-000000?style=flat-square&logo=vercel&logoColor=white)](https://athuridha.my.id)
+[![Titipit.id](https://img.shields.io/badge/Service-titipit.id-0B3FAE?style=flat-square&logo=googlechrome&logoColor=white)](https://titipit.id)
+[![Email](https://img.shields.io/badge/Email-athuridhaa%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:athuridhaa@gmail.com)
 
 ---
 
-<h2 align="left">🔧 Technologies and Tools I Use:</h2>
+### About
+
+Information Systems graduate (**Universitas Tarumanagara**, GPA 3.53/4.00) and Master of Computer Science student (**Universitas Esa Unggul**) working across **IT Support**, **Data Analysis**, and **Web Information Systems**.
+
+- **IT Operations & Support:** Managing product master data in the SPIN 5 Integrated ERP, resolving helpdesk tickets across Vending Machine (VM), RACE retail, and ERP systems, maintaining servers, email services, and MySQL databases, supporting QRIS and Midtrans digital payments, and building campus network infrastructure.
+- **Data Analysis & Reporting:** Producing monthly retail and vending machine sales reports, building Power BI dashboards, and conducting machine learning and spatial data research on residential property pricing.
+- **Certification:** **BNSP Certificate of Competence** in Database Administration and Design (*Data Scientist qualification*, LSP Universitas Tarumanagara, valid 2026 to 2029).
+
+---
+
+### Technical Skills & Tools
+
+| Domain | Technologies & Competencies |
+| :--- | :--- |
+| **IT Support & Infrastructure** | Helpdesk Ticketing (VM, RACE Retail, SPIN 5 ERP), Campus Network Design & Troubleshooting, Server & Email Administration, LMS Maintenance, QRIS & Midtrans Payment Support |
+| **Data & BI** | Power BI (Data Preparation & Dashboard Development), Monthly Sales Reporting, Data Recap & Validation, Product Master Data Management (SKU, Pricing, Import/Export) |
+| **Languages & Frameworks** | Python, TypeScript, JavaScript, PHP, SQL, HTML5, CSS3, Next.js, React |
+| **Databases & Platforms** | MySQL, PostgreSQL, Firebase (Firestore), Git |
+
 <p align="left">
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-    <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-    <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
-    <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-    <a href="https://www.postgresql.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-    <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="34" height="34" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="34" height="34" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="34" height="34" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="34" height="34" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="34" height="34" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="34" height="34" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="34" height="34" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="34" height="34" />
+  <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="34" height="34" />
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="34" height="34" />
 </p>
 
 ---
 
-<h2 align="left">👨🏻‍💻 About Me:</h2>
-<ul>
-  <li>:computer: I'm a Web Developer passionate about creating seamless digital experiences.</li>
-  <li>:hourglass_flowing_sand: Currently diving deeper into <b>Cloud Computing</b> and <b>ERP Systems</b>.</li>
-  <li>:rocket: Open to collaborations and always exploring innovative technologies!</li>
-  <li>:art: I’m also a Graphic Designer, creating visual magic with tools like Photoshop & Illustrator.</li>
-</ul>
+### Selected Live Systems & Projects
+
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **Titipit.id** | Software development and IT solutions service delivering custom web applications and information systems (rated 5.0/5 from client reviews). | [titipit.id](https://titipit.id/) |
+| **E-Rapor SMK Pratama Mulya** | Web-based academic portal and school report system managing student data, daily attendance, assessments, and report cards in daily school operations. | [erapor-pmk.titipit.id](https://erapor-pmk.titipit.id/) |
+| **ChicBeauty Home Service** | Online appointment booking, service catalog, and booking management web application delivered through Titipit.id. | [chicbeauty.codzy.net](https://chicbeauty.codzy.net/) |
+| **MyHelpDesk** | Multi-department helpdesk and ticketing platform with ticket workflows, SLA monitoring, dynamic forms, and department-based access control. | Personal Project |
 
 ---
 
-<h2 align="left">📊 GitHub Stats:</h2>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=athuridha&show_icons=true&theme=radical" alt="Athuridha's GitHub Stats" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=athuridha&layout=compact&theme=radical" alt="Top Languages">
-</p>
+### Peer-Reviewed Publications
 
----
+1. **Pemodelan Harga Properti Residensial di Jabodetabek Berbasis XGBoost-SHAP dan Risiko Banjir**  
+   *Amara Thuridha, Dedi Trisnawarman* · **Journal of Innovative and Creativity (Joecy Journal)**, Vol. 6 No. 2 (2026), pp. 32865-32873  
+   DOI: [`10.31004/joecy.v6i2.11288`](https://www.joecy.org/index.php/joecy/article/view/11288)
 
-<h2 align="left">:heart: Let's Get Connected:</h2>
-<p align="left">
-  <a href="https://www.linkedin.com/in/amara-thuridha-3baa3122b/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://athuridha.my.id" target="_blank">
-    <img src="https://img.shields.io/badge/-Portfolio-red?style=flat-square&logo=appveyor&logoColor=white">
-  </a>
-</p>
+2. **Pengembangan Spatial Hedonic Residual Anomaly Scoring untuk Deteksi Anomali Harga Listing Properti Residensial Jabodetabek**  
+   *Dedi Trisnawarman, Amara Thuridha* · **Infotech: Journal of Technology Information**, Vol. 12 No. 2 (2026)  
+   DOI: [`10.37365/jti.v12i2.660`](https://jurnal.kampuswiduri.ac.id/index.php/infoteh/article/view/660)
