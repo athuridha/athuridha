@@ -4,7 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,45:0b3fae,100:2563eb&height=185&section=header&text=Amara%20Thuridha&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=IT%20Support%20%C2%B7%20Data%20Analyst%20%C2%B7%20Web%20Developer&descAlignY=58&descSize=17" width="100%" alt="Amara Thuridha Banner" />
 
   <!-- Dynamic Typing SVG -->
-  <a href="https://athuridha.my.id">
+  <a href="https://athuridha.space">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=16&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=620&lines=Building+Web+Systems+%26+Data+Dashboards;Founder+%40+Titipit.id;Python+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+SQL+%C2%B7+Power+BI" alt="Typing SVG" />
   </a>
 
