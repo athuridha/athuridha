@@ -12,7 +12,7 @@
 
   <!-- Quick Links -->
   <p align="center">
-    <a href="https://athuridha.my.id"><img src="https://img.shields.io/badge/Portfolio-athuridha.my.id-0B3FAE?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+    <a href="https://athuridha.space"><img src="https://img.shields.io/badge/Portfolio-athuridha.space-0B3FAE?style=for-the-badge&logo=vercel&logoColor=white" /></a>
     <a href="https://titipit.id"><img src="https://img.shields.io/badge/Studio-titipit.id-1E293B?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" /></a>
     <a href="https://linkedin.com/in/athuridha"><img src="https://img.shields.io/badge/LinkedIn-athuridha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
     <a href="mailto:athuridhaa@gmail.com"><img src="https://img.shields.io/badge/Email-athuridhaa%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
